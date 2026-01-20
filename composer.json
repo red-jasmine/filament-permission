@@ -20,8 +20,8 @@
         }
     ],
     "require": {
-        "red-jasmine/filament-support": "1.0.x-dev",
-        "red-jasmine/permission": "1.0.x-dev",
+        "red-jasmine/filament-support": "^1.0",
+        "red-jasmine/permission": "^1.0",
         "bezhansalleh/filament-shield": "^4"
     },
     "require-dev": {
@@ -62,6 +62,5 @@
             "dev-develop": "1.0.x-dev"
         }
     },
-    "minimum-stability": "dev",
     "prefer-stable": true
 }
